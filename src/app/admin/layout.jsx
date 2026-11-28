@@ -5,7 +5,7 @@ import {
   ListItemButton, ListItemIcon, ListItemText, Button, Badge, useMediaQuery, useTheme
 } from '@mui/material';
 import { 
-  Dashboard, Inventory, Category, ViewCarousel, Storefront, LocalOffer, ReceiptLong, PeopleAlt, VideoLibrary, ContactMail, Menu, NotificationsNone
+  Dashboard, Inventory, Category, ViewCarousel, Storefront, LocalOffer, PeopleAlt, VideoLibrary, ContactMail, Menu, NotificationsNone
 } from '@mui/icons-material';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
@@ -35,7 +35,6 @@ export default function AdminLayout({ children }) {
   const [authorized, setAuthorized] = useState(false);
   const [isSuperAdmin, setIsSuperAdmin] = useState(false);
   const [navigationLinks, setNavigationLinks] = useState(['products']);
-  const [pendingOrders, setPendingOrders] = useState(0);
   const [newEnquiriesCount, setNewEnquiriesCount] = useState(0);
   const [notificationCount, setNotificationCount] = useState(0);
   const [notificationSince, setNotificationSince] = useState('');
@@ -48,9 +47,6 @@ export default function AdminLayout({ children }) {
   useEffect(() => {
     if (pathname === '/admin/login') return;
     let active = true;
-    const loadOrders = () => fetch('/api/orders').then(response => response.json()).then(result => {
-      if (active && result.success) setPendingOrders(result.data.filter(order => order.orderStatus === 'Pending').length);
-    }).catch(() => {});
     fetch('/api/admin/auth').then(response => response.json()).then(result => {
       if (!active) return;
       if (!result.success) {
@@ -64,16 +60,13 @@ export default function AdminLayout({ children }) {
       const since = savedSince || new Date().toISOString();
       if (!savedSince) saveNotificationSince(since);
       setNotificationSince(since);
-      loadOrders();
     }).catch(() => router.replace('/admin/login'));
-    const interval = setInterval(loadOrders, 10000);
-    return () => { active = false; clearInterval(interval); };
+    return () => { active = false; };
   }, [pathname, router]);
 
   const iconsByKey = {
     dashboard: <Dashboard />,
     products: <Inventory />,
-    orders: <Badge badgeContent={pendingOrders} color="error" max={99}><ReceiptLong /></Badge>,
     enquiries: <ContactMail />,
     brands: <Category />,
     banners: <ViewCarousel />,
