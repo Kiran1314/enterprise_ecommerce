@@ -98,9 +98,9 @@ export default function ReturnPolicyPage() {
               <Typography color="text.primary">
                 <strong>Phone / WhatsApp:</strong>{' '}
                 <Link href="tel:+971549912095">+971549912095</Link>
-                {' / '}
+                {' | '}
                 <Link href="tel:+971508020472">+971 508020472</Link>
-                {' / '}
+                <br />
                 <Link href="tel:+971507675420">+971507675420</Link>
               </Typography>
               <Typography color="text.primary">

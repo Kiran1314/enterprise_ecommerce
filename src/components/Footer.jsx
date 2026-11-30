@@ -46,9 +46,8 @@ export default function Footer() {
               <Typography variant="body2" color="grey.300" sx={{ display: 'flex', alignItems: 'flex-start', gap: 1 }}>
                 <Phone sx={{ fontSize: 18, color: 'var(--auto-yellow)', mt: 0.25 }} />
                 <Box component="span" sx={{ display: 'flex', flexDirection: 'column' }}>
-                  <span>+971549912095</span>
-                  <span>+971 508020472</span>
-                  <span>+971507675420</span>
+                  <span>
+                    +971549912095 <Box component="span" sx={{ px: 0.5 }}>|</Box> +971 508020472 <Box component="span" sx={{ px: 0.5 }}>|</Box>  +971507675420</span>
                 </Box>
               </Typography>
               <Typography variant="body2" color="grey.300" sx={{ display: 'flex', alignItems: 'flex-start', gap: 1 }}>

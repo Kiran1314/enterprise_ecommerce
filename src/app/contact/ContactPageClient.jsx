@@ -110,10 +110,8 @@ function ContactContent({ initialSettings, productParam, skuParam }) {
               <Box>
                 <Typography variant="subtitle2" fontWeight="bold">Phone / WhatsApp</Typography>
                 <Box sx={{ display: 'flex', flexDirection: 'column' }}>
-                  <Typography variant="body2" color="text.secondary">+971549912095</Typography>
-                  <Typography variant="body2" color="text.secondary">+971 508020472</Typography>
                   <Typography variant="body2" color="text.secondary">
-                    +971507675420
+                    +971549912095 <Box component="span" sx={{ px: 0.5 }}>|</Box> +971 508020472 <Box component="span" sx={{ px: 0.5 }}>|</Box>  +971507675420
                   </Typography>
                 </Box>
               </Box>

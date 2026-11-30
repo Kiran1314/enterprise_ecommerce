@@ -161,9 +161,9 @@ export default function TermsAndConditionsPage() {
                   <Typography variant="body1" sx={{ mt: 0.5 }}>
                     <strong>Phone / WhatsApp:</strong>{' '}
                     <Link href="tel:+971549912095" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>+971549912095</Link>
-                    {' / '}
+                    {' | '}
                     <Link href="tel:+971508020472" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>+971 508020472</Link>
-                    {' / '}
+                    <br />
                     <Link href="tel:+971507675420" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>+971507675420</Link>
                   </Typography>
                 </Box>
