@@ -96,10 +96,18 @@ export default function ReturnPolicyPage() {
                 <strong>Store Address:</strong> SHARJAH AL KHAN ROD INDUSTRIAL AREA NO 2 BAGLAF BILDING NEAR BAGLAF MOSQUE
               </Typography>
               <Typography color="text.primary">
-                <strong>Phone / WhatsApp:</strong> <Link href="tel:+971507675420">+971507675420</Link>
+                <strong>Phone / WhatsApp:</strong>{' '}
+                <Link href="tel:+971549912095">+971549912095</Link>
+                {' / '}
+                <Link href="tel:+971508020472">+971 508020472</Link>
+                {' / '}
+                <Link href="tel:+971507675420">+971507675420</Link>
               </Typography>
               <Typography color="text.primary">
-                <strong>Email:</strong> <Link href="mailto:Saleemkhan02017@gmail.com">Saleemkhan02017@gmail.com</Link>
+                <strong>Email:</strong>{' '}
+                <Link href="mailto:Arif.hadawal@yahoo.com">Arif.hadawal@yahoo.com</Link>
+                {' / '}
+                <Link href="mailto:Saleemkhan02017@gmail.com">Saleemkhan02017@gmail.com</Link>
               </Typography>
             </Box>
           </Box>

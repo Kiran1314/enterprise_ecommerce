@@ -2,7 +2,6 @@ import { NextResponse } from 'next/server';
 import dbConnect from '@/lib/dbConnect';
 import Enquiry from '@/models/Enquiry';
 import Product from '@/models/Product';
-import Settings from '@/models/Settings';
 import { getProductEnquiryMessage } from '@/lib/productEnquiryMessage';
 import { sendProductEnquiryEmail } from '@/lib/enquiryEmails';
 import { getEnquiryStatuses } from '@/lib/getEnquiryStatuses';
@@ -39,10 +38,7 @@ export async function POST(request) {
     }
     if (!product) return NextResponse.json({ success: false, error: 'This product is no longer available.' }, { status: 404 });
 
-    const settings = await Settings.findOne().select('companyPhone').lean();
-    const productWhatsappPhone = String(product.whatsappNumber || '').replace(/\D/g, '');
-    const storeWhatsappPhone = String(settings?.companyPhone || '+971507675420').replace(/\D/g, '');
-    const whatsappPhone = productWhatsappPhone || storeWhatsappPhone || '971507675420';
+    const whatsappPhone = '971507675420';
     const statuses = await getEnquiryStatuses();
     if (!statuses.length) throw new Error('No enquiry statuses are configured.');
     const contact = { name, phone, email };

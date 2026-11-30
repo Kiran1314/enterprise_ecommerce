@@ -164,10 +164,18 @@ export default function PrivacyPolicyPage() {
                 </Typography>
                 <Box sx={{ mt: 2 }}>
                   <Typography variant="body1">
-                    <strong>Email:</strong> <Link href="mailto:Saleemkhan02017@gmail.com" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>Saleemkhan02017@gmail.com</Link>
+                    <strong>Email:</strong>{' '}
+                    <Link href="mailto:Arif.hadawal@yahoo.com" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>Arif.hadawal@yahoo.com</Link>
+                    {' / '}
+                    <Link href="mailto:Saleemkhan02017@gmail.com" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>Saleemkhan02017@gmail.com</Link>
                   </Typography>
                   <Typography variant="body1" sx={{ mt: 0.5 }}>
-                    <strong>Phone / WhatsApp:</strong> <Link href="tel:+971507675420" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>+971507675420</Link>
+                    <strong>Phone / WhatsApp:</strong>{' '}
+                    <Link href="tel:+971549912095" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>+971549912095</Link>
+                    {' / '}
+                    <Link href="tel:+971508020472" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>+971 508020472</Link>
+                    {' / '}
+                    <Link href="tel:+971507675420" sx={{ color: '#6600cc', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }}>+971507675420</Link>
                   </Typography>
                 </Box>
               </Box>

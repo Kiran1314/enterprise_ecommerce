@@ -1,24 +1,11 @@
 'use client';
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { Box, IconButton, Tooltip } from '@mui/material';
 import { Phone } from '@mui/icons-material';
 
 export default function ContactButtons() {
-  const [phone, setPhone] = useState('');
-
-  useEffect(() => {
-    let active = true;
-    fetch('/api/settings')
-      .then(response => response.json())
-      .then(result => {
-        if (active && result.success) setPhone(result.data?.companyPhone?.trim() || '');
-      })
-      .catch(() => {});
-    return () => { active = false; };
-  }, []);
-
-  const whatsappNumber = phone.replace(/\D/g, '');
-  if (!phone) return null;
+  const phone = '+971507675420';
+  const whatsappNumber = '971507675420';
 
   return (
     <Box sx={{ position: 'fixed', right: { xs: 16, sm: 24 }, bottom: { xs: 20, sm: 24 }, zIndex: 1200, display: 'grid', gap: 1.25 }}>

@@ -43,11 +43,20 @@ export default function Footer() {
               <Typography variant="body2" color="grey.300" sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
                 <LocationOn sx={{ fontSize: 18, color: 'var(--auto-yellow)' }} /> {settings?.companyAddress || 'SHARJAH AL KHAN ROD INDUSTRIAL AREA NO 2 BAGLAF BILDING NEAR BAGLAF MOSQUE'}
               </Typography>
-              <Typography variant="body2" color="grey.300" sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                <Phone sx={{ fontSize: 18, color: 'var(--auto-yellow)' }} /> {settings?.companyPhone || '+971507675420'}
+              <Typography variant="body2" color="grey.300" sx={{ display: 'flex', alignItems: 'flex-start', gap: 1 }}>
+                <Phone sx={{ fontSize: 18, color: 'var(--auto-yellow)', mt: 0.25 }} />
+                <Box component="span" sx={{ display: 'flex', flexDirection: 'column' }}>
+                  <span>+971549912095</span>
+                  <span>+971 508020472</span>
+                  <span>+971507675420</span>
+                </Box>
               </Typography>
-              <Typography variant="body2" color="grey.300" sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
-                <Email sx={{ fontSize: 18, color: 'var(--auto-yellow)' }} /> {settings?.companyEmail || 'Saleemkhan02017@gmail.com'}
+              <Typography variant="body2" color="grey.300" sx={{ display: 'flex', alignItems: 'flex-start', gap: 1 }}>
+                <Email sx={{ fontSize: 18, color: 'var(--auto-yellow)', mt: 0.25 }} />
+                <Box component="span" sx={{ display: 'flex', flexDirection: 'column' }}>
+                  <span>Arif.hadawal@yahoo.com</span>
+                  <span>Saleemkhan02017@gmail.com</span>
+                </Box>
               </Typography>
               <Link
                 href="/contact"

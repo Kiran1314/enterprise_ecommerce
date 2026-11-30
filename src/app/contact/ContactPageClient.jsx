@@ -15,7 +15,6 @@ const EMAILJS_TEMPLATE_ID = 'template_ho34ljt';
 const EMAILJS_PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || '4tmYGx6CbVQf9ceI_';
 const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || '6LdBESsuAAAAAIsT-jHFOTgYgI-varZbnXdINr9m';
 const EMAILJS_TO_EMAIL = 'Saleemkhan02017@gmail.com';
-const EMAILJS_CC_EMAIL = 'superrfjapanweb@gmail.com';
 
 function ContactContent({ initialSettings, productParam, skuParam }) {
   const recaptchaRef = useRef(null);
@@ -61,7 +60,6 @@ function ContactContent({ initialSettings, productParam, skuParam }) {
           user_email: formState.email,
           to_email: EMAILJS_TO_EMAIL,
           recipient_email: EMAILJS_TO_EMAIL,
-          cc_email: EMAILJS_CC_EMAIL,
           reply_to: formState.email,
           phone: formState.phone,
           user_phone: formState.phone,
@@ -111,9 +109,13 @@ function ContactContent({ initialSettings, productParam, skuParam }) {
               <Phone sx={{ color: '#BD5E22', mt: 0.5 }} />
               <Box>
                 <Typography variant="subtitle2" fontWeight="bold">Phone / WhatsApp</Typography>
-                <Typography variant="body2" color="text.secondary">
-                  {settings?.companyPhone || '+971507675420'}
-                </Typography>
+                <Box sx={{ display: 'flex', flexDirection: 'column' }}>
+                  <Typography variant="body2" color="text.secondary">+971549912095</Typography>
+                  <Typography variant="body2" color="text.secondary">+971 508020472</Typography>
+                  <Typography variant="body2" color="text.secondary">
+                    +971507675420
+                  </Typography>
+                </Box>
               </Box>
             </Box>
 
@@ -121,9 +123,12 @@ function ContactContent({ initialSettings, productParam, skuParam }) {
               <Email sx={{ color: '#BD5E22', mt: 0.5 }} />
               <Box>
                 <Typography variant="subtitle2" fontWeight="bold">Email Address</Typography>
-                <Typography variant="body2" color="text.secondary">
-                  {settings?.companyEmail || 'Saleemkhan02017@gmail.com'}
-                </Typography>
+                <Box sx={{ display: 'flex', flexDirection: 'column' }}>
+                  <Typography variant="body2" color="text.secondary">Arif.hadawal@yahoo.com</Typography>
+                  <Typography variant="body2" color="text.secondary">
+                    Saleemkhan02017@gmail.com
+                  </Typography>
+                </Box>
               </Box>
             </Box>
 
